@@ -1,0 +1,5 @@
+$user = new App\Models\User;
+$user->name = "Admin";
+$user->email = "pemerintahsudimoro2005@gmail.com";
+$user->password = Hash::make("ZKJ1PASahN2w");
+$user->save();
